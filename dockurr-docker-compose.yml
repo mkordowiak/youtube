@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  samba:
+    image: dockurr/samba
+    container_name: samba
+    environment:
+      - USER=samba
+      - PASS=SecretPass!
+      - NAME=Data
+    ports:
+      - "445:445"
+    volumes:
+      - /var/dockurr/
+    restart: always
+
