@@ -11,6 +11,6 @@ services:
     ports:
       - "445:445"
     volumes:
-      - /var/dockurr/
+      - /var/jellyfi/media:/storage
     restart: always
 
